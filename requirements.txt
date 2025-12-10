@@ -1,0 +1,35 @@
+# fastapi
+# uvicorn[standard]
+# sqlalchemy
+# python-dotenv
+# transformers
+# torch
+# sentence-transformers
+# psycopg2-binary
+# python-multipart
+# whisper
+# pandas
+
+# openai-whisper 
+# ffmpeg-python
+
+
+fastapi
+uvicorn[standard]
+sqlalchemy
+python-dotenv
+transformers
+torch
+sentence-transformers
+psycopg2-binary
+python-multipart
+whisper
+openai-whisper
+ffmpeg-python
+pandas
+
+# Optional but recommended for smoother ML
+accelerate
+optimum
+scikit-learn
+
